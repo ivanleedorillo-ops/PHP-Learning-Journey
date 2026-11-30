@@ -265,6 +265,24 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <p>Ideal for search bars, filters, or pagination where the request only retrieves data without causing side effects on the server, allowing users to bookmark or share specific result links easily.</p>
             </div>
         </section>
+        <section class="lesson-section" id="Get-Post-Notes">
+            <div class="section-heading">
+                <div>
+                    <p class="label">Get and Post Notes</p>
+                    <h2>Important GET and Post Notes</h2>
+                </div>
+                <span class="type-badge">Notes</span>
+            </div>
+            <p>The GET method is designed for retrieving data from a server without altering its state. When a GET request is sent, parameters and values are appended directly to the end of the URL as a query string (for example, [example.com/search?query=notes](https://example.com/search?query=notes)).</p>
+            <br>
+            <p>Because the data lives inside the web address itself, GET requests are easy to bookmark, cache, and share via links—making them ideal for search queries, page navigation, and content filtering. However, URLs have character length limits and are openly visible in browser histories, server logs, and network traffic, which means GET should never be used to transmit sensitive details like passwords or personal data.</p>
+            <br>
+            <p>The POST method is used to submit data to a server to create or update a resource. Instead of attaching values to the URL, POST packages the data inside the body of the HTTP request, keeping the parameters hidden from the address bar and browser history. This approach removes strict URL length restrictions and allows for sending much larger payloads, including complex data structures and file uploads. Because POST requests modify server data and are not stored in the URL, they cannot be bookmarked and are the standard choice for submitting forms, processing logins, and handling sensitive or state-changing transactions.</p>
+            <br>
+            <p><b>"input type="text" name="username"">"</b> is an HTML form element that creates a single-line text box in the browser where a user can type their username. The type="text" attribute sets the field as plain text, while the name="username" attribute gives the input a key so the browser knows what label to attach to the typed value when the form is submitted.</p> 
+            <br>
+            <p><b>$_POST["username"]</b> is a PHP superglobal array element that reads the submitted value from an HTTP POST request using "username" as the lookup key. When a user submits a form using method="POST", PHP collects all named inputs into $_POST, allowing your server script to access whatever text was entered into the field named username (and validate or sanitize it before using it).</p>
+        </section>
 
         <nav class="lesson-navigation" aria-label="Lesson navigation">
             <a href="../02-arithmetic/index.php">&larr; Previous: Arithmetic</a>

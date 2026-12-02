@@ -283,6 +283,47 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <br>
             <p><b>$_POST["username"]</b> is a PHP superglobal array element that reads the submitted value from an HTTP POST request using "username" as the lookup key. When a user submits a form using method="POST", PHP collects all named inputs into $_POST, allowing your server script to access whatever text was entered into the field named username (and validate or sanitize it before using it).</p>
         </section>
+        <section class="lesson-section" id="mini-experiment">
+                <div class="section-heading">
+                    <div>
+                        <p class="label">Mini Experiment</p>
+                        <h2>GET vs POST</h2>
+                    </div>
+                    <span class="type-badge">Experiment</span>
+                </div>
+                <div class="example-grid">
+                    <div class="code-example">
+                        <span class="block-label">PHP code</span>
+                        <pre><code>
+<?php
+$favorite_food = "";
+$submitted_food = "";
+
+if (isset($_GET['favorite_food'])) {
+    $submitted_food = htmlspecialchars($_GET['favorite_food']);
+}
+?>
+$favorite_food = "";
+$submitted_food = "";
+
+if (isset($_GET['favorite_food'])) {
+    $submitted_food = htmlspecialchars($_GET['favorite_food']);
+}
+
+                        </code></pre>
+                    </div>
+                    <div class="output-example">
+                    <span class="block-label">Output</span>
+                    <form action="" method="get">
+                        <label for="favorite_food">Enter your favorite food:</label>
+                        <input type="text" name="favorite_food" id="favorite_food" placeholder="Your favorite food">
+                        <input type="submit" value="Submit">
+                        <br>
+                        <p><strong>Your favorite food is: <?php echo $submitted_food; ?></strong></p>
+                    </form>
+                </div>
+            </div>
+        </section>
 
         <nav class="lesson-navigation" aria-label="Lesson navigation">
             <a href="../02-arithmetic/index.php">&larr; Previous: Arithmetic</a>

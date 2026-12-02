@@ -323,6 +323,37 @@ if (isset($_GET['favorite_food'])) {
                     </form>
                 </div>
             </div>
+            <div class="example-grid">
+                    <div class="code-example">
+                        <span class="block-label">PHP code</span>
+                        <pre><code>
+<?php
+$favorite_food2 = "";
+$submitted_food2 = "";
+if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST"){
+    $submitted_food2 = htmlspecialchars($_POST['favorite_food2'] ?? '');
+}
+?>
+$favorite_food = "";
+$submitted_food = "";
+if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST"){
+    $submitted_food = htmlspecialchars($_POST['favorite_food2'] ?? '');
+}
+?>
+
+                        </code></pre>
+                    </div>
+                    <div class="output-example">
+                    <span class="block-label">Output</span>
+                    <form action="" method="post">
+                        <label for="favorite_food">Enter your favorite food:</label>
+                        <input type="text" name="favorite_food2" id="favorite_food2" placeholder="Your favorite food">
+                        <input type="submit" value="Submit">
+                        <br>
+                        <p><strong>Your favorite food is: <?php echo $submitted_food2; ?></strong></p>
+                    </form>
+                </div>
+            </div>
         </section>
 
         <nav class="lesson-navigation" aria-label="Lesson navigation">

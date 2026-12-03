@@ -334,8 +334,8 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST"){
     $submitted_food2 = htmlspecialchars($_POST['favorite_food2'] ?? '');
 }
 ?>
-$favorite_food = "";
-$submitted_food = "";
+$favorite_food2 = "";
+$submitted_food2 = "";
 if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST"){
     $submitted_food = htmlspecialchars($_POST['favorite_food2'] ?? '');
 }
@@ -353,6 +353,81 @@ if (($_SERVER["REQUEST_METHOD"] ?? '') === "POST"){
                         <p><strong>Your favorite food is: <?php echo $submitted_food2; ?></strong></p>
                     </form>
                 </div>
+            </div>
+            <br>
+            <div>
+                <p><strong>GET puts food=Adobo in the URL query string where it is visible, bookmarkable, and length-limited, whereas POST sends the data inside the request body so the URL stays clean and hidden from the query string.</strong></p>
+            </div>
+        </section>
+        <section class="lesson-section" id="final-challenge">
+            <div class="section-heading">
+                <div>
+                    <p class="label">Final Challenge</p>
+                    <h2>Simple Registration Preview</h2>
+                </div>
+                <span class="type-badge">Challenge</span>
+            </div>
+            <div class="example-grid">
+                <div class="code-example">
+                    <span class="block-label">PHP code</span>
+                    <pre><code>
+<?php
+$fullname = "";
+$email = "";
+$course = "";
+$yearlevel = "";
+$favoritelanguage = "";
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST'){
+    $fullname = htmlspecialchars($_POST['fullname'] ?? '');
+    $email = htmlspecialchars($_POST['email'] ?? '');
+    $course = htmlspecialchars($_POST['course'] ?? '');
+    $yearlevel = htmlspecialchars($_POST['yearlevel'] ?? '');
+    $favlanguage = htmlspecialchars($_POST['favlanguage'] ?? '');
+}
+?>
+$fullname = "";
+$email = "";
+$course = "";
+$yearlevel = "";
+$favlanguage = "";
+
+if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST'){
+    $fullname = htmlspecialchars($_POST['fullname'] ?? '');
+    $email = htmlspecialchars($_POST['email'] ?? '');
+    $course = htmlspecialchars($_POST['course'] ?? '');
+    $yearlevel = htmlspecialchars($_POST['yearlevel'] ?? '');
+    $favoritelanguage = htmlspecialchars($_POST['favlanguage'] ?? '');
+}
+                    </code></pre>
+                </div>
+            <div class="output-example">
+                <span class="block-label">Output</span>
+                <form action="" method="post">
+                    <label for="fullname">Full Name: </label>
+                    <input type="text" name="fullname" id="fullname" placeholder="Enter Your Fullname">
+                    <br>
+                    <label for="email">Email: </label>
+                    <input type="text" name="email" placeholder="Enter Your Email">
+                    <br>
+                    <label for="Course">Course: </label>
+                    <input type="text" name="course" placeholder="Enter Your course">
+                    <br>
+                    <label for="yearlevel">Year Level: </label>
+                    <input type="text" name="yearlevel" placeholder="Enter Your Year Level">
+                    <br>
+                    <label for="favlanguage">Favorite Language: </label>
+                    <input type="text" name="favlanguage" placeholder="Enter Your Favorite" >
+                    <br>
+                    <input type="submit" value="Submit">
+                    <br>
+                    <p><strong>Your Full Name is: <?php echo$fullname;?></strong></p>
+                    <p><strong>Your Email is <?php echo $email; ?></strong></p>
+                    <p><strong>Your Course is <?php echo $course;?></strong></p>
+                    <p><strong>Your Year Level is <?php echo $yearlevel; ?></strong></p>
+                    <p><strong>Your Favorite Language is <?php echo $favlanguage; ?></strong></p>
+                </form>
+            </div>
             </div>
         </section>
 

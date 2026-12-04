@@ -211,8 +211,8 @@ $completed_lessons = 1;
                         </p>
                     </div>
 
-                    <span class="status upcoming">
-                        working
+                    <span class="status">
+                        Completed
                     </span>
                 </a>
                 </div>

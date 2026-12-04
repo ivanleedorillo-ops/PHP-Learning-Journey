@@ -31,7 +31,7 @@
             </div>
             <div>
                 <span>Status</span>
-                <strong class="on-going-text">On going</strong>
+                <strong class="completed-text">Completed</strong>
             </div>
         </section>
         <nav class="topic-navigation" aria-label="Lesson Topics">
@@ -433,7 +433,7 @@ if (($_SERVER['REQUEST_METHOD'] ?? '') === 'POST'){
 
         <nav class="lesson-navigation" aria-label="Lesson navigation">
             <a href="../02-arithmetic/index.php">&larr; Previous: Arithmetic</a>
-            <a href="../../index.php">All lessons &rarr;</a>
+            <a href=PHP-Learning-Journey\lessons\04-Math-Functions>Next: Math Functions &rarr;</a>
         </nav>
     </main>
 
